@@ -8,8 +8,7 @@ import (
 )
 
 func TestIsAnInclLine(t *testing.T) {
-	var np NullParser
-	fpNull := New("intro", np)
+	fpNull := New("intro", NullParser{})
 
 	type inclTest struct {
 		line        string
@@ -50,8 +49,7 @@ func TestIsAnInclLine(t *testing.T) {
 }
 
 func TestStripComment(t *testing.T) {
-	var np NullParser
-	fpNull := New("intro", np)
+	fpNull := New("intro", NullParser{})
 
 	type commentTest struct {
 		line    string

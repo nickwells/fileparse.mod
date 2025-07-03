@@ -12,7 +12,7 @@ import (
 )
 
 func TestEchoParser(t *testing.T) {
-	var buf bytes.Buffer
+	buf := bytes.Buffer{}
 	w := bufio.NewWriter(&buf)
 	ep := fileparse.EchoParser{Writer: w}
 	loc := location.New("testLoc")
@@ -36,8 +36,7 @@ func TestEchoParser(t *testing.T) {
 }
 
 func TestParse(t *testing.T) {
-	var np fileparse.NullParser
-	fpNull := fileparse.New("intro", np)
+	fpNull := fileparse.New("intro", fileparse.NullParser{})
 
 	testCases := []struct {
 		filename    string
