@@ -1,6 +1,6 @@
-github.com/nickwells/location.mod v1.2.31 h1:EOu+08nGf3Z2VrNZvibvO+U3pKnfvHx0bwfTAcrFNoc=
-github.com/nickwells/location.mod v1.2.31/go.mod h1:qUYH/HDtVUu5Fhnq1l6aARlxnrFJ2CBJxxvkTqwvcyk=
-github.com/nickwells/testhelper.mod/v2 v2.4.1 h1:HWAhF6VQFruXikmEWFD0rOTAdQzLhA2LngTFkEonAW4=
-github.com/nickwells/testhelper.mod/v2 v2.4.1/go.mod h1:VKA7xmqXuyzdnDRWUJlKiOte5sDUfGDYyDa6Sk0sF7w=
-golang.org/x/exp v0.0.0-20250606033433-dcc06ee1d476 h1:bsqhLWFR6G6xiQcb+JoGqdKdRU6WzPWmK8E0jxTjzo4=
-golang.org/x/exp v0.0.0-20250606033433-dcc06ee1d476/go.mod h1:3//PLf8L/X+8b4vuAfHzxeRUl04Adcb341+IGKfnqS8=
+github.com/nickwells/location.mod v1.2.32 h1:cQ6NyI4FfruyDs6ZR1+SfKoKZu9Z9qmFrVokgoQ9+ZM=
+github.com/nickwells/location.mod v1.2.32/go.mod h1:FIP2iamyhfwFy+nAejYKuYk+yUEMptBcELrz2d8pC8E=
+github.com/nickwells/testhelper.mod/v2 v2.4.2 h1:ymEgxs2HcfmGXYpVUf/jS4srndWiOPLHaGKaU0KwpsQ=
+github.com/nickwells/testhelper.mod/v2 v2.4.2/go.mod h1:VKA7xmqXuyzdnDRWUJlKiOte5sDUfGDYyDa6Sk0sF7w=
+golang.org/x/exp v0.0.0-20250620022241-b7579e27df2b h1:M2rDM6z3Fhozi9O7NWsxAkg/yqS/lQJ6PmkyIV3YP+o=
+golang.org/x/exp v0.0.0-20250620022241-b7579e27df2b/go.mod h1:3//PLf8L/X+8b4vuAfHzxeRUl04Adcb341+IGKfnqS8=
