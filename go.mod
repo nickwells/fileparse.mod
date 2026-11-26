@@ -1,7 +1,7 @@
 module github.com/nickwells/fileparse.mod
 
 require (
-	github.com/nickwells/location.mod v1.2.40
+	github.com/nickwells/location.mod v1.2.41
 	github.com/nickwells/testhelper.mod/v3 v3.0.0
 )
 
